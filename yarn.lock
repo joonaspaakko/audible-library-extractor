@@ -42,10 +42,10 @@
   dependencies:
     "@egjs/component" "^3.0.2"
 
-"@crxjs/vite-plugin@^2.7.1":
-  version "2.7.1"
-  resolved "https://registry.yarnpkg.com/@crxjs/vite-plugin/-/vite-plugin-2.7.1.tgz#9f768e19139854e941624d484e0ab16cd609eee2"
-  integrity sha512-mn77Lc1ilIvbO7ZqijjNy+AnRgc8srkfHOtV6HrGrYZgRe8YI3aIcSjHJCU5Kq75SejEZGrdAoHdn3gBGeKpEA==
+"@crxjs/vite-plugin@^3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@crxjs/vite-plugin/-/vite-plugin-3.0.0.tgz#96995c1e468d11df2ddd26a836d1399aa5fe4d59"
+  integrity sha512-86InOwnuCC6WPAC6/fsZYAzrmxbWn4qLtrchA6iApJ+CoWugHbyWJlsav1ZH2quw+Laq+1T6LBHMjYwxEVtyEQ==
   dependencies:
     "@webcomponents/custom-elements" "^1.5.0"
     acorn-walk "^8.3.5"
