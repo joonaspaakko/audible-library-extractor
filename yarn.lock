@@ -104,25 +104,25 @@
   resolved "https://registry.npmjs.org/@egjs/list-differ/-/list-differ-1.0.1.tgz"
   integrity sha512-OTFTDQcWS+1ZREOdCWuk5hCBgYO4OsD30lXcOCyVOAjXMhgL5rBRDnt/otb6Nz8CzU0L/igdcaQBDLWc4t9gvg==
 
-"@emnapi/core@1.11.2":
-  version "1.11.2"
-  resolved "https://registry.yarnpkg.com/@emnapi/core/-/core-1.11.2.tgz#fab0a0f3c492d11f5a9ac9065d0d73955ee1c1c9"
-  integrity sha512-TC8MkTuZUtcTSiFeuC0ksCh9QIJ5+F21MvZ4Wn4ORfYaFJ/0dsiudv5tVkejgwZlwQ39jL9WWDe2lz8x0WglOA==
+"@emnapi/core@2.0.0-beta.3":
+  version "2.0.0-beta.3"
+  resolved "https://registry.yarnpkg.com/@emnapi/core/-/core-2.0.0-beta.3.tgz#42ff7653bcb394b570198021bf6e491e8e583a73"
+  integrity sha512-KA+gOBtbifRATmUa/Gpf5C2B2EJ0r4brHUT3XSgACeHREcuiObXH56xd+B3fFsEFbUT04VBEe6MuZiCtMp0tQg==
   dependencies:
-    "@emnapi/wasi-threads" "1.2.2"
+    "@emnapi/wasi-threads" "2.2.0"
     tslib "^2.4.0"
 
-"@emnapi/runtime@1.11.2":
-  version "1.11.2"
-  resolved "https://registry.yarnpkg.com/@emnapi/runtime/-/runtime-1.11.2.tgz#eb22f04d76febfdf4f87fdaff54c8a53f6bf0dbd"
-  integrity sha512-kyOl3X0DuTiT1h2ft8r2fYO8JYtU9a9Xis/zBSiGArNaagCOWx90N1k2wxp18czFDH+OgcWGb5ZP/XMt3dcyPA==
+"@emnapi/runtime@2.0.0-beta.3":
+  version "2.0.0-beta.3"
+  resolved "https://registry.yarnpkg.com/@emnapi/runtime/-/runtime-2.0.0-beta.3.tgz#2727c0f0106167ce9c2cb11fdf8110156ed47676"
+  integrity sha512-ayb/PyyLzpwRyFVxeC0uoEHu59QlB1iWGcGsOpXQcaB/Dc+uGfBmNmpCHp3HmTT0t8lSsMmg3j7+tdJW/TlHjQ==
   dependencies:
     tslib "^2.4.0"
 
-"@emnapi/wasi-threads@1.2.2":
-  version "1.2.2"
-  resolved "https://registry.yarnpkg.com/@emnapi/wasi-threads/-/wasi-threads-1.2.2.tgz#4c93becf5bfa3b13d1bbdcc06aee38321ad8139a"
-  integrity sha512-c95qOXkHdydNKhscBTebqEC1CVAZpyqOfVfBzQ1qgzyl3gfeldUjIggDbIZgDKsHLgnsM+igH7TJ/eAasaVuMA==
+"@emnapi/wasi-threads@2.2.0":
+  version "2.2.0"
+  resolved "https://registry.yarnpkg.com/@emnapi/wasi-threads/-/wasi-threads-2.2.0.tgz#7cfa71b2466ce84297ed733d46c543b35741c067"
+  integrity sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==
   dependencies:
     tslib "^2.4.0"
 
@@ -335,122 +335,122 @@
     stylus "~0.54.8"
     stylus-loader "~3.0.2"
 
-"@napi-rs/lzma-android-arm-eabi@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-android-arm-eabi/-/lzma-android-arm-eabi-1.5.1.tgz#5f3587db48dbdf4282cdb77f14e2576c75a1a5ef"
-  integrity sha512-sahBe4ko2Z69NPTddaX6ZgbQZu9SDoITxw1S3dWl1gAGynZG34qHHCT8UaUMFxf3h3zMhCJjEzz4basaBxiTuQ==
+"@napi-rs/lzma-android-arm-eabi@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-android-arm-eabi/-/lzma-android-arm-eabi-1.5.3.tgz#222092bdb1d816e8dcfcd825c5257ab74ed3cfaa"
+  integrity sha512-Jo8Ej9sTXZO+vHVllHPYxcHVoW4dQe30eLx7wk3H786vv2zy/qIIi5KoO6WhK/VsSBhAb13xbIa/vc4maUgp8Q==
 
-"@napi-rs/lzma-android-arm64@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-android-arm64/-/lzma-android-arm64-1.5.1.tgz#50ff89cbd0d389264091f21cc2a887e32ecebe49"
-  integrity sha512-7tkQAJJuBHxAxiEBNFgSTpvrtGpbwZYYJUSOmGEK3OfbdbNeoT2rdBxpM/gY1s+itEVbtOSlpaRPPG19MnwOzA==
+"@napi-rs/lzma-android-arm64@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-android-arm64/-/lzma-android-arm64-1.5.3.tgz#6efbd3e8879e240fc7dc10c8e9f145217f295ea7"
+  integrity sha512-BUEMluJxOJ/9WkZH/IFyyi3viNQGEByodAHDbmJ/k7mVhabGIxjYBea3MmnyTZoIoqZs/ftAKH7jhVCIj+k6mw==
 
-"@napi-rs/lzma-darwin-arm64@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-darwin-arm64/-/lzma-darwin-arm64-1.5.1.tgz#abf56eb52f79788884926defa830d4bf0c7368a4"
-  integrity sha512-XWX8gtF+GHGk3nH3Wm3QUZNcxw9QHsFVZz3MzVLhWWHhceede1J4/vD+3dj3E1iKB9G6mualaZxOoD08R3E+7g==
+"@napi-rs/lzma-darwin-arm64@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-darwin-arm64/-/lzma-darwin-arm64-1.5.3.tgz#ab993f9d7dcf58c7a2a10b7f539feb03ddf4486b"
+  integrity sha512-ea46AUzmoGqWnrDP8JNea14TCiVMmxWtaD/d5YjRgh1KbL3YfZ9O2BZzfF7DAF+yrVuAQqS52rHveysjnzYlJA==
 
-"@napi-rs/lzma-darwin-x64@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-darwin-x64/-/lzma-darwin-x64-1.5.1.tgz#bf42f8bdcb9c9ffc840e017e9ef3bbc957b49a6e"
-  integrity sha512-CfsqUpMTI1z8enrA/b+GcHM6YDI8D0kqCiqPYEnst4rbOABQ9KZ92ybTTNnlnZ7A017WoMZKUEWc36KXDwi0xg==
+"@napi-rs/lzma-darwin-x64@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-darwin-x64/-/lzma-darwin-x64-1.5.3.tgz#8f76649d29af556f73214eb10dc8daf8e0eefe9f"
+  integrity sha512-/vz8UpAe/9fV7JiTrT+lAV9Xk9bK4F28u8JRDNIYdGaT7lXP0r/e7YjDvBuJZ9bJtStW4nn/08q5Q7yfFmsF1Q==
 
-"@napi-rs/lzma-freebsd-x64@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-freebsd-x64/-/lzma-freebsd-x64-1.5.1.tgz#77deaed3cd03214005a59874c56ac65c2584e9ec"
-  integrity sha512-bTyNfg90FXIgE61U7l14aMmVOqRQ6AyP5JMT3jmCStaZI18apLNPdzZ8i7yqxZfKvRMVfPjE2brXIw27c+RRgA==
+"@napi-rs/lzma-freebsd-x64@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-freebsd-x64/-/lzma-freebsd-x64-1.5.3.tgz#c92f48ad02a71b46eb59311f1d985bf46b8c28c3"
+  integrity sha512-gAxemzm8Zk1OaMXihd0L8zeAb/P+71NqhrYnrPVweW3cTXg7XACC+zXQsvENAvHhkroeHCfaMmFupRwfHi+u7A==
 
-"@napi-rs/lzma-linux-arm-gnueabihf@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-arm-gnueabihf/-/lzma-linux-arm-gnueabihf-1.5.1.tgz#bdbfb2c9352e2f4d297ecb034ed92e6a538e8c3e"
-  integrity sha512-vNE+D8nrw+eOkBsdKCsmDhowDV3pIMKXEhedvXfbgrWbrO7GlZJH+RXL+X+RYLxGwi8Ym61ZMt15sIOnNmh9Sw==
+"@napi-rs/lzma-linux-arm-gnueabihf@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-arm-gnueabihf/-/lzma-linux-arm-gnueabihf-1.5.3.tgz#3268943186a0bb1d3f5dabd93961ee7491b7730e"
+  integrity sha512-T7ZvCSEAKGoYSw7vIwdKgk1ZaYl8V1JLTgWSlGhnYBau23R9qZP79ONiF7FTosXnvR8G9RLe9peVuVGS5GI7ig==
 
-"@napi-rs/lzma-linux-arm64-gnu@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-arm64-gnu/-/lzma-linux-arm64-gnu-1.5.1.tgz#7382da151ace5308a80487566e5672c935b8f5df"
-  integrity sha512-csUem4WgoKGTprv/pOPm9UIWbb+hrfUwYXefpTHPAEGVFLl5behEFabisJ7FtihCa3yG2Efcl+yw25rlhhrIYw==
+"@napi-rs/lzma-linux-arm64-gnu@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-arm64-gnu/-/lzma-linux-arm64-gnu-1.5.3.tgz#c3314c83a53f0dd8a2d52a4f7e0bd161222d40f2"
+  integrity sha512-fEfgGb/y8jo2X57cTtMQ62XSD57rxDbpSbT38TSq0gSMKg6A/zq3oOxZLRfoCuZkL3cDtuZMi4fAuo6xIkP5eQ==
 
-"@napi-rs/lzma-linux-arm64-musl@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-arm64-musl/-/lzma-linux-arm64-musl-1.5.1.tgz#26e2496ef6b169412cf62ccc11fef3277ecff467"
-  integrity sha512-kB/xhlVN1eLvVmDJSKZEjp5Gg2xDYexNrB5jwpSMbOkeGS6N9AasByPBg5VqCpMYC+zZi7DM458DRhtWYhqXTQ==
+"@napi-rs/lzma-linux-arm64-musl@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-arm64-musl/-/lzma-linux-arm64-musl-1.5.3.tgz#d083c08943a660362810fea513a13ad0e9294369"
+  integrity sha512-Phe10HwfNrtM7U2XsVLhJGePWOgx0BVW2/EWUBq1hoPkmKuUTjbrFj8y4XSTGS5eHMWABUtehnkbX+MPnN5sKg==
 
-"@napi-rs/lzma-linux-ppc64-gnu@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-ppc64-gnu/-/lzma-linux-ppc64-gnu-1.5.1.tgz#673f802da03fa049968ef68cf055338caef8515c"
-  integrity sha512-s28RW0W1yBWQc1nbPdF7tp14koqslY3ZWLVI8uaanX292Dc6ezd4NPVwxEoCNBVON/oD7BmUbWGtyFvmm7dQ5A==
+"@napi-rs/lzma-linux-ppc64-gnu@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-ppc64-gnu/-/lzma-linux-ppc64-gnu-1.5.3.tgz#a8d98cb5deeb43a6c8f5eef49857a9701650ed7c"
+  integrity sha512-rhuUE76jYbXZaR5oXAWqvfXzxoZKaCFM1nTH3yrdmz2Jtog5mnFcmyJ9WjDFmUgzQo062p1WfXWm3FA8SJOwaA==
 
-"@napi-rs/lzma-linux-riscv64-gnu@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-riscv64-gnu/-/lzma-linux-riscv64-gnu-1.5.1.tgz#61ea53821aaaf90539ead592d1e45d5c1b6ee19c"
-  integrity sha512-+lGNwYlIN14YPMTNvYtIJJqHFevDTd6Juw/1NmXbWx/iRd/LLrjhlM/yluMX6pxs6NkOGsuuEXJJrbbEUS59OQ==
+"@napi-rs/lzma-linux-riscv64-gnu@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-riscv64-gnu/-/lzma-linux-riscv64-gnu-1.5.3.tgz#37e0182b3cacd14880d7c5acc12edad7992ae5a1"
+  integrity sha512-ogeKmHMV80J1uGYu5Lg4XVacyQxv9wapsEMEKH6beFtouIpo5wZMod5/zGLNHA+sg0/9HIAQbm/bVFJ5flkiQQ==
 
-"@napi-rs/lzma-linux-s390x-gnu@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-s390x-gnu/-/lzma-linux-s390x-gnu-1.5.1.tgz#6adf3af1313b59240a2907b60e6394047c54c9b3"
-  integrity sha512-PB44FFWWFrLeQowhcep1hPD1YcLqKlnnY60RMU74qrxTlr4YGEyzeMItJqh2uivBfv9kQScOF/B0J9+Vab/oyw==
+"@napi-rs/lzma-linux-s390x-gnu@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-s390x-gnu/-/lzma-linux-s390x-gnu-1.5.3.tgz#d5d42a0c2d3e3b5ec4c2a92a322c621f782a0682"
+  integrity sha512-FvFzkI1zzVUqpX21UQdLZ0efTPxDolaCH1bqIp6k7hMTtx0RNwHJgcrsbGXQisAJ8uLWKRKncwNVL8MzcBVxUg==
 
-"@napi-rs/lzma-linux-x64-gnu@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-x64-gnu/-/lzma-linux-x64-gnu-1.5.1.tgz#e57d4306966078662038094fb38eb9146dc3aea9"
-  integrity sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==
+"@napi-rs/lzma-linux-x64-gnu@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-x64-gnu/-/lzma-linux-x64-gnu-1.5.3.tgz#428c35608b4f052728b98fb314e2b437596f24a3"
+  integrity sha512-cqF0sRTngwVgnH0y7OV/5zWKWZomMYY71t3gzjtmJou4oPoWQHjxmO1Jo5E3GqUg2bPk+Fp3DcRw1xLAeKs1cg==
 
-"@napi-rs/lzma-linux-x64-musl@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-x64-musl/-/lzma-linux-x64-musl-1.5.1.tgz#19aefcc2c715f442266f06ac3b334b92ae987c1d"
-  integrity sha512-I3nsYrWtrW9JpeCr+mkJIVDt0HY3m6qVUBs5vTtoIvJQxwqf1PBXSy5IS7T53ksQFH2kd2UX8rLxJ7B4WISpZg==
+"@napi-rs/lzma-linux-x64-musl@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-linux-x64-musl/-/lzma-linux-x64-musl-1.5.3.tgz#ef159985fe2362f7685c0725965ecddcde204f45"
+  integrity sha512-ZBMasmon/mQmwIKNCWDJagq/zq45vvDQzhSijJSBSIgyef8IRvoD9O4H2lq62Lrq3toHxhlMD2D85jwUVr4QQw==
 
-"@napi-rs/lzma-wasm32-wasi@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-wasm32-wasi/-/lzma-wasm32-wasi-1.5.1.tgz#a559c5364aa9c2ca3aca457d9b5ea21f50fc1b62"
-  integrity sha512-gy3wwPBa6+XEyA4fUzq6CClrXA1ajXjuVf5zbnHytJRgoHznj+mvpU3+co2fxXwqTCmIpn6KrzqH5bRDztBPhA==
+"@napi-rs/lzma-wasm32-wasi@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-wasm32-wasi/-/lzma-wasm32-wasi-1.5.3.tgz#76d65fa821c563d67627d5db3be52f2cf34dd826"
+  integrity sha512-gJ2YpVByn8xNbSCbOwQhCN9Jc2ZQY0ERx/K3XFDldbyiFXCphbEnciptp3bwqcp+WUJvIvpZxcKP1+6tcUEj1g==
   dependencies:
-    "@emnapi/core" "1.11.2"
-    "@emnapi/runtime" "1.11.2"
-    "@napi-rs/wasm-runtime" "^1.1.6"
+    "@emnapi/core" "2.0.0-beta.3"
+    "@emnapi/runtime" "2.0.0-beta.3"
+    "@napi-rs/wasm-runtime" "~1.2.7"
 
-"@napi-rs/lzma-win32-arm64-msvc@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-win32-arm64-msvc/-/lzma-win32-arm64-msvc-1.5.1.tgz#4e24c7b1e37009e5f781b82f1e7de29b44621fa9"
-  integrity sha512-dK+huOsHiyH6oJjij+cnjqFCakk2HgWmpI12Xm4pLUyPphe4ebYoJBgehaNAxprmjFqBQ7nL95YPVz9BHyqmPg==
+"@napi-rs/lzma-win32-arm64-msvc@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-win32-arm64-msvc/-/lzma-win32-arm64-msvc-1.5.3.tgz#f9c6c5ec288806eaa1b78c570bc518fbb5dcea77"
+  integrity sha512-oB9iJluslRc3bZ3upZ7ZD2tJfICX3tjTsqS8jUUWK+d7PpJei/oZ3YklBLNyczmLZ+JXHYZlBbotIeVCaoNGPw==
 
-"@napi-rs/lzma-win32-ia32-msvc@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-win32-ia32-msvc/-/lzma-win32-ia32-msvc-1.5.1.tgz#3e112893c59917fac22449b977f6ba628af61559"
-  integrity sha512-dGE8L+0EQ+GyU9ap9InqB/t/PmPG/bLj918q7OsJ29FuTdn8fK4OX3U4IQZhylHIA+/dQ/SXJk5n4yfah2XVvA==
+"@napi-rs/lzma-win32-ia32-msvc@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-win32-ia32-msvc/-/lzma-win32-ia32-msvc-1.5.3.tgz#ca8295bc0952d7e8239b9d16bda6a5ea414ea602"
+  integrity sha512-b5HxoRno1C9kS9I9pH9E7uYO9oMEQZ2RuOzAs8+PafoHzcHA5KMzSibNfA//seedILG1w22IS7YfrW4s0+4FvA==
 
-"@napi-rs/lzma-win32-x64-msvc@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-win32-x64-msvc/-/lzma-win32-x64-msvc-1.5.1.tgz#6bef03b521fc17761a92adcc83e1bc40686b0211"
-  integrity sha512-EKW4t/iqdCT/xnd5t9oXLvVER/PMNAWXKqUAl3fgvUcOILeZIIht77/dVnfFcc9htA/DCBXC/6YQWdW+LusjFA==
+"@napi-rs/lzma-win32-x64-msvc@1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma-win32-x64-msvc/-/lzma-win32-x64-msvc-1.5.3.tgz#b9caf7bcac35ead33534737e7e00b572794ac9af"
+  integrity sha512-cPH8uIK0aaD9KZ0FTPBBPTIvncNHQ2Si3DNTP2rjPWyDRVV+syT2dWvlmkiklKgnRipXtx4eJ+tYQZhG30/+9w==
 
-"@napi-rs/lzma@^1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@napi-rs/lzma/-/lzma-1.5.1.tgz#5d7fb1424e3ca4c420434cbb71aa12e938bdeac6"
-  integrity sha512-sgOZ89+y8cDbY+3WbzR8CtIhCuFRWotZ9/2PjPVDJHz6np5KFTAev0DrwiyTJTgFsCRDhfGlbmhMgyhHbWdZ6g==
+"@napi-rs/lzma@^1.5.3":
+  version "1.5.3"
+  resolved "https://registry.yarnpkg.com/@napi-rs/lzma/-/lzma-1.5.3.tgz#201cb84db3b7f73f62b335bab05a66e8e9515992"
+  integrity sha512-QSIzELPyd2A7mcaDiJEWjwzApoAOWq9PVl9xYq+CxzIwstufv48s8aBgOUr0sgbjGmb15aYU88YKNaFaCaOuhQ==
   optionalDependencies:
-    "@napi-rs/lzma-android-arm-eabi" "1.5.1"
-    "@napi-rs/lzma-android-arm64" "1.5.1"
-    "@napi-rs/lzma-darwin-arm64" "1.5.1"
-    "@napi-rs/lzma-darwin-x64" "1.5.1"
-    "@napi-rs/lzma-freebsd-x64" "1.5.1"
-    "@napi-rs/lzma-linux-arm-gnueabihf" "1.5.1"
-    "@napi-rs/lzma-linux-arm64-gnu" "1.5.1"
-    "@napi-rs/lzma-linux-arm64-musl" "1.5.1"
-    "@napi-rs/lzma-linux-ppc64-gnu" "1.5.1"
-    "@napi-rs/lzma-linux-riscv64-gnu" "1.5.1"
-    "@napi-rs/lzma-linux-s390x-gnu" "1.5.1"
-    "@napi-rs/lzma-linux-x64-gnu" "1.5.1"
-    "@napi-rs/lzma-linux-x64-musl" "1.5.1"
-    "@napi-rs/lzma-wasm32-wasi" "1.5.1"
-    "@napi-rs/lzma-win32-arm64-msvc" "1.5.1"
-    "@napi-rs/lzma-win32-ia32-msvc" "1.5.1"
-    "@napi-rs/lzma-win32-x64-msvc" "1.5.1"
+    "@napi-rs/lzma-android-arm-eabi" "1.5.3"
+    "@napi-rs/lzma-android-arm64" "1.5.3"
+    "@napi-rs/lzma-darwin-arm64" "1.5.3"
+    "@napi-rs/lzma-darwin-x64" "1.5.3"
+    "@napi-rs/lzma-freebsd-x64" "1.5.3"
+    "@napi-rs/lzma-linux-arm-gnueabihf" "1.5.3"
+    "@napi-rs/lzma-linux-arm64-gnu" "1.5.3"
+    "@napi-rs/lzma-linux-arm64-musl" "1.5.3"
+    "@napi-rs/lzma-linux-ppc64-gnu" "1.5.3"
+    "@napi-rs/lzma-linux-riscv64-gnu" "1.5.3"
+    "@napi-rs/lzma-linux-s390x-gnu" "1.5.3"
+    "@napi-rs/lzma-linux-x64-gnu" "1.5.3"
+    "@napi-rs/lzma-linux-x64-musl" "1.5.3"
+    "@napi-rs/lzma-wasm32-wasi" "1.5.3"
+    "@napi-rs/lzma-win32-arm64-msvc" "1.5.3"
+    "@napi-rs/lzma-win32-ia32-msvc" "1.5.3"
+    "@napi-rs/lzma-win32-x64-msvc" "1.5.3"
 
-"@napi-rs/wasm-runtime@^1.1.6":
-  version "1.2.6"
-  resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.6.tgz#bc856c4ab60cd9c6c8e4432b5d6f50ceba0ca8f4"
-  integrity sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==
+"@napi-rs/wasm-runtime@~1.2.7":
+  version "1.2.7"
+  resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.7.tgz#8af2f08d9c9ef4fbbee90060dc6b5c1ca19e4739"
+  integrity sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ==
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
@@ -3265,10 +3265,10 @@ yargs@^18.1.0:
     y18n "^5.0.5"
     yargs-parser "^22.0.0"
 
-zip-a-folder@^7.0.1:
-  version "7.0.1"
-  resolved "https://registry.yarnpkg.com/zip-a-folder/-/zip-a-folder-7.0.1.tgz#5210b645b8bf0fa26c72ec10c17cc2f69c3a13d8"
-  integrity sha512-XD9X0s/f8ttc2/PGKO2wC0G/MO523KkVVLuIyrcd7feUZzwK2x8rdAYXA9rxmQsf2jciqCwFGsm1Dqe5XE5F8A==
+zip-a-folder@^7.2.2:
+  version "7.2.2"
+  resolved "https://registry.yarnpkg.com/zip-a-folder/-/zip-a-folder-7.2.2.tgz#b48faf3eb8e051437548e2299ceaf1fe8f30efe2"
+  integrity sha512-h63I791U75ZNkF24QfX/kYver7PoZTVZTvnXbiLWt0UE3RgYpcvoYI0IIpc8kxM4vAM+4l7HwXNYV+RJSjfdzg==
   dependencies:
-    "@napi-rs/lzma" "^1.5.1"
+    "@napi-rs/lzma" "^1.5.3"
     tinyglobby "^0.2.17"
