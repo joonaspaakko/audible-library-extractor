@@ -44,7 +44,7 @@
     "downloadjs": "^1.4.7",
     "fflate": "^0.8.2",
     "fitty": "^2.3.6",
-    "fuse.js": "^6.6.2",
+    "fuse.js": "^7.5.0",
     "howler": "^2.2.3",
     "ios-haptics": "^3.2.0",
     "jquery": "^4.0.0",
