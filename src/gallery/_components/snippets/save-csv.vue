@@ -479,7 +479,8 @@ export default {
                 break;
                 
               case "sample":
-                let sample = book[key] || (book.asin ? ('https://www.audible.com/webplayer?asin=' + book.asin + '&isSample=true') : '');
+                let sampleOrigin = vue.$store.state.urlOrigin || 'https://www.audible.com';
+                let sample = book[key] || (book.asin ? (sampleOrigin + '/webplayer?asin=' + book.asin + '&isSample=true') : '');
                 if ( sample && vue.googleSheets ) {
                   sample = vue.googleSheetsLinkifyImage( sample, 'https://i.imgur.com/R2N6OTy.png', 20 ); 
                 }
@@ -493,7 +494,8 @@ export default {
                 break;
                 
               case "webPlayer":
-                let webPlayerURL = book.asin ? ('https://www.audible.com/webplayer?asin=' + book.asin) : '';
+                let webPlayerOrigin = vue.$store.state.urlOrigin || 'https://www.audible.com';
+                let webPlayerURL = book.asin ? (webPlayerOrigin + '/webplayer?asin=' + book.asin) : '';
                 if ( webPlayerURL && vue.googleSheets ) webPlayerURL = vue.googleSheetsLinkifyImage( webPlayerURL, 'https://i.imgur.com/PdFLCdl.png', 20 );
                 return webPlayerURL || '';
                 break;

@@ -57,17 +57,17 @@
 	"content_scripts": [{
   	"run_at": "document_idle",
     "matches": [
-      "*://*.audible.com/library/*",
-      "*://*.audible.ca/library/*",
-      "*://*.audible.co.uk/library/*",
-      "*://*.audible.de/library/*",
-      "*://*.audible.it/library/*",
-      "*://*.audible.com.au/library/*",
-      "*://*.audible.in/library/*",
-      "*://*.audible.co.jp/library/*",
-      "*://*.audible.fr/library/*",
-      "*://*.audible.es/library/*",
-      "*://*.audible.com.br/library/*"
+      "*://*.audible.com/library*",
+      "*://*.audible.ca/library*",
+      "*://*.audible.co.uk/library*",
+      "*://*.audible.de/library*",
+      "*://*.audible.it/library*",
+      "*://*.audible.com.au/library*",
+      "*://*.audible.in/library*",
+      "*://*.audible.co.jp/library*",
+      "*://*.audible.fr/library*",
+      "*://*.audible.es/library*",
+      "*://*.audible.com.br/library*"
     ],
     "js": ["audible-library-extractor-content-script.js"]
   }],

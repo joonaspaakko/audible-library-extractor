@@ -65,7 +65,7 @@ export default {
       listenerUrl: window.location.origin + "/listener",
       podcastsUrl: window.location.origin + "/library/podcasts",
       purchaseHistoryUrl: window.location.origin + "/account/purchase-history", // tf=orders&df=2021
-      domainExtension: window.location.hostname.replace('www.audible', ''),
+      domainExtension: window.location.hostname.replace(/^(?:www\.)?audible/i, ''),
       newBooks: [],
       library: {
         books: [],

@@ -17,7 +17,7 @@ window._ = _;
 var domainExtension = false;
 var galleryUrl;
 
-const audibleLibraryUrlPattern = /^https?:\/\/[^/]*\.audible\.[a-z.]+\/library\//i;
+const audibleLibraryUrlPattern = /^https?:\/\/([^/]*\.)?audible\.[a-z.]+\/library(\/|\?|$)/i;
 
 function isAudibleLibraryTab( url ) { return !!(url && audibleLibraryUrlPattern.test( url )); }
 
@@ -86,13 +86,14 @@ chrome.storage.local.get(['audibledata', 'metadata']).then(data => {
 // Extension icon click action....
 // https://developer.chrome.com/extensions/pageAction
 // https://developer.chrome.com/extensions/pageAction#event-onClicked
-chrome.action.onClicked.addListener(tabId => {
+chrome.action.onClicked.addListener(clickedTab => {
   // https://developer.chrome.com/extensions/tabs
   // https://developer.chrome.com/extensions/tabs#method-query
   chrome.tabs.query({ active: true, currentWindow: true }).then(tabs => {
-    var tab = tabs[0];
+    var tab = tabs[0] || clickedTab;
+    var tabUrl = tab?.url || clickedTab?.url;
 
-    if ( isAudibleLibraryTab( tab.url ) ) {
+    if ( isAudibleLibraryTab( tabUrl ) ) {
       // Sends message to the content script...
       // https://developer.chrome.com/apps/messaging#simple
       // https://developer.chrome.com/extensions/tabs#method-sendMessage
@@ -122,7 +123,7 @@ chrome.action.onClicked.addListener(tabId => {
 });
 
 // LISTENS FOR A MESSAGES form the content script
-chrome.runtime.onMessage.addListener( async (message, sender) => {
+chrome.runtime.onMessage.addListener((message, sender) => {
   if (message.action === "refresh") {
     chrome.tabs.update( sender.tab.id, { url: message.url });
   }
@@ -198,56 +199,56 @@ function makeContextMenu() {
     
     // https://developer.chrome.com/docs/extensions/reference/contextMenus/
     // Permissions: contextMenus
-    chrome.contextMenus.removeAll();
+    chrome.contextMenus.removeAll(() => {
+      const audibleLink = {
+        id: 'ale-to-audible',
+        title: "1. Audible"+ domainExtension +"/library",
+        contexts: ["all"]
+      };
+      if ( !domainExtension ) {
+        audibleLink.title = "1. Audible.com/library (placeholder)"
+      }
+      chrome.contextMenus.create( audibleLink );
+      
+      const galleryLink = {
+        id: 'ale-to-gallery',
+        title: "2. Extension gallery",
+        contexts: ["all"]
+      };
+      if ( !(libraryExists || wishlistExists) ) {
+        galleryLink.enabled = false;
+        galleryLink.title   = galleryLink.title + ' ' + '(available after extraction)';
+      }
+      chrome.contextMenus.create( galleryLink );
     
-    const audibleLink = {
-      id: 'ale-to-audible',
-      title: "1. Audible"+ domainExtension +"/library",
-      contexts: ["all"]
-    };
-    if ( !domainExtension ) {
-      audibleLink.title = "1. Audible.com/library (placeholder)"
-    }
-    chrome.contextMenus.create( audibleLink );
-    
-    const galleryLink = {
-      id: 'ale-to-gallery',
-      title: "2. Extension gallery",
-      contexts: ["all"]
-    };
-    if ( !(libraryExists || wishlistExists) ) {
-      galleryLink.enabled = false;
-      galleryLink.title   = galleryLink.title + ' ' + '(available after extraction)';
-    }
-    chrome.contextMenus.create( galleryLink );
-  
-    chrome.contextMenus.create({
-      id: 'separator-1',
-      type: "separator",
-      contexts: ["all"]
-    });
-    
-    chrome.contextMenus.create({
-      id: 'ale-to-docs',
-      title: "3. Documentation",
-      contexts: ["all"]
-    });
-    
-    chrome.contextMenus.create({
-      id: 'ale-to-github',
-      title: "4. Github project page",
-      contexts: ["all"]
-    });
-    
-    chrome.contextMenus.create({
-      id: 'ale-to-github-issues',
-      title: "5. Github issues",
-      contexts: ["all"]
-    }); 
-    chrome.contextMenus.create({
-      id: 'ale-to-github-discussions',
-      title: "6. Github discussions",
-      contexts: ["all"]
+      chrome.contextMenus.create({
+        id: 'separator-1',
+        type: "separator",
+        contexts: ["all"]
+      });
+      
+      chrome.contextMenus.create({
+        id: 'ale-to-docs',
+        title: "3. Documentation",
+        contexts: ["all"]
+      });
+      
+      chrome.contextMenus.create({
+        id: 'ale-to-github',
+        title: "4. Github project page",
+        contexts: ["all"]
+      });
+      
+      chrome.contextMenus.create({
+        id: 'ale-to-github-issues',
+        title: "5. Github issues",
+        contexts: ["all"]
+      }); 
+      chrome.contextMenus.create({
+        id: 'ale-to-github-discussions',
+        title: "6. Github discussions",
+        contexts: ["all"]
+      });
     });
     
   });
