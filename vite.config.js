@@ -21,7 +21,7 @@ import Components from 'unplugin-vue-components/vite';
 import dynamicImport from 'vite-plugin-dynamic-import';
 import loadVersion from 'vite-plugin-package-version';
 import { viteSingleFile } from "vite-plugin-singlefile";
-import { customFilePathsJSON, customSingleFileGallery } from "./custom-vite-plugins.js";
+import { customFilePathsJSON, customSingleFileGallery, customFirefoxManifest } from "./custom-vite-plugins.js";
 import { ViteEjsPlugin } from "vite-plugin-ejs";
 import { visualizer } from 'rollup-plugin-visualizer';
 
@@ -188,6 +188,7 @@ export default defineConfig({
     }),
     customFilePathsJSON,
     customSingleFileGallery,
+    customFirefoxManifest,
     visualizer(),
   ],
   resolve: {

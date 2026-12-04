@@ -30,7 +30,8 @@ export default {
   },
   created: function() {
     if (this.book) {
-      this.url = 'https://www.audible.com/webplayer?asin=' + this.book.asin;
+      const origin = this.$store.state.urlOrigin || 'https://www.audible.com';
+      this.url = origin + '/webplayer?asin=' + this.book.asin;
     }
   }
 };

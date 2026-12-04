@@ -3,10 +3,14 @@ import color from "picocolors"
 import pkg from "./package.json" with { type: "json" };
 import * as fs from 'fs';
 
-// REMOVE PREVIOUS ZIP FILES
-// Doesn't care what zip it is. Any zip is removed (from the root).
+// REMOVE PREVIOUS ZIP FILES FOR THE CURRENT TARGET
+const isFirefox = process.env.targetBrowser === 'firefox';
 const root = fs.readdirSync('./');
-const files = root.filter( ( elm ) => elm.match(/.*\.(zip?)/ig));
+const files = root.filter( ( elm ) => {
+    if ( !elm.match(/.*\.(zip|xpi)$/ig) ) return false;
+    const isFirefoxZip = /-firefox\.(zip|xpi)$/i.test( elm );
+    return isFirefox ? isFirefoxZip : !isFirefoxZip;
+});
 files.forEach(function( file ) {
     fs.rmSync('./'+ file, { force: true }); 
 });
@@ -20,7 +24,8 @@ files.forEach(function( file ) {
 // MAKE A NEW ZIP FILE FROM './dist'
 var version = pkg.version ? '-'+pkg.version : '';
 var draft = pkg.draft ? '-draft' : '';
-var filename = `${pkg.name}${version}${draft}.zip`;
+var browserSuffix = isFirefox ? '-firefox' : '';
+var filename = `${pkg.name}${version}${draft}${browserSuffix}.zip`;
 var padding = 3;
 var repeatString = (str, num) => {
     return num > 0 ? Array(num+1).join(str) : "";

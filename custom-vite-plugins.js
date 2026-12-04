@@ -86,3 +86,51 @@ export const customSingleFileGallery = {
 		}
 	}
 };
+
+// Transforms the CRXJS-generated dist/manifest.json into a Firefox MV3-compatible
+// manifest when building with targetBrowser=firefox.
+export const customFirefoxManifest = {
+	name: 'Custom Firefox MV3 manifest',
+	closeBundle() {
+		if ( buildSingleFile || process.env.targetBrowser !== 'firefox' ) return;
+
+		const manifestPath = './dist/manifest.json';
+		if ( !fs.existsSync( manifestPath ) ) return;
+
+		const manifest = JSON.parse( fs.readFileSync( manifestPath, 'utf8' ) );
+
+		// Chrome-only manifest key
+		delete manifest.key;
+
+		// Firefox MV3 uses background.scripts (with type: "module") instead of service_worker
+		if ( manifest.background?.service_worker ) {
+			const workerScript = manifest.background.service_worker;
+			delete manifest.background.service_worker;
+			manifest.background.scripts = [ workerScript ];
+		}
+
+		// Strip Chrome-only use_dynamic_url from web_accessible_resources
+		if ( Array.isArray( manifest.web_accessible_resources ) ) {
+			manifest.web_accessible_resources = manifest.web_accessible_resources.map( entry => {
+				const { use_dynamic_url, ...rest } = entry;
+				return rest;
+			});
+		}
+
+		// Preserve the existing AMO add-on GUID and declare Gecko compatibility
+		manifest.browser_specific_settings = {
+			gecko: {
+				id: '{85cf32d1-0d63-458d-92d0-edb955d308da}',
+				strict_min_version: '140.0',
+				data_collection_permissions: {
+					required: ['none'],
+				},
+			},
+			gecko_android: {
+				strict_min_version: '142.0',
+			},
+		};
+
+		fs.writeFileSync( manifestPath, JSON.stringify( manifest, null, 2 ) + '\n' );
+	}
+};
